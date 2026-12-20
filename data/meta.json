@@ -1,17 +1,17 @@
 {
-  "runAt": "2026-12-20T15:21:45.936Z",
+  "runAt": "2026-12-20T15:52:24.442Z",
   "today": "2026-12-20",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/50643151992",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/50646396038",
   "afiSpecials": {
     "ok": true,
     "dataDate": "2026-12-20",
-    "films": 59,
+    "films": 67,
     "error": null
   },
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 142,
+      "ms": 170,
       "summary": {
         "alamo-dc": "5 films today, 29 days",
         "alamo-cc": "3 films today, 29 days"
@@ -19,7 +19,7 @@
     },
     "amc": {
       "ok": true,
-      "ms": 24323,
+      "ms": 24632,
       "summary": {
         "hoffman": "AMC Hoffman Center 22 (#337): 16 films today, 53 days, 1387 showtimes",
         "tysons": "AMC Tysons Corner 16 (#366): 9 films today, 44 days, 1371 showtimes",
@@ -28,7 +28,7 @@
     },
     "miracle": {
       "ok": true,
-      "ms": 2218,
+      "ms": 2490,
       "summary": {
         "events": 9,
         "days": 5,
@@ -37,7 +37,7 @@
     },
     "suns": {
       "ok": true,
-      "ms": 3521,
+      "ms": 3576,
       "summary": {
         "events": 15,
         "filmPages": 1,
@@ -47,7 +47,7 @@
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4154,
+      "ms": 4395,
       "summary": {
         "si-lockheed": "1 features today, 4 days with features, 6 dates listed, 7 films on the page",
         "si-airbus": "1 features today, 4 days with features, 6 dates listed, 7 films on the page"
@@ -55,7 +55,7 @@
     },
     "angelika": {
       "ok": true,
-      "ms": 3849,
+      "ms": 3643,
       "summary": {
         "today": 3,
         "days": 1,
@@ -64,17 +64,17 @@
     },
     "afi": {
       "ok": true,
-      "ms": 21088,
+      "ms": 36874,
       "summary": {
-        "films": 59,
-        "errs": 8,
+        "films": 67,
+        "errs": 0,
         "today": 11,
-        "days": 56
+        "days": 58
       }
     },
     "4eye": {
       "ok": true,
-      "ms": 4958,
+      "ms": 3449,
       "summary": {
         "rows": 10,
         "today": 2
@@ -127,7 +127,7 @@
       "dataDate": "2026-12-20",
       "source": "afi",
       "filmsToday": 11,
-      "days": 56,
+      "days": 58,
       "error": null
     },
     "miracle": {
