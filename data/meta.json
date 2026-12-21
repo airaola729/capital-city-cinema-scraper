@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-21T15:22:00.281Z",
+  "runAt": "2026-12-21T19:58:02.639Z",
   "today": "2026-12-21",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/50832820255",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/50886018775",
   "afiSpecials": {
     "ok": true,
     "dataDate": "2026-12-21",
@@ -11,24 +11,24 @@
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 169,
+      "ms": 97,
       "summary": {
-        "alamo-dc": "6 films today, 28 days",
+        "alamo-dc": "5 films today, 28 days",
         "alamo-cc": "4 films today, 28 days"
       }
     },
     "amc": {
       "ok": true,
-      "ms": 23854,
+      "ms": 23145,
       "summary": {
-        "hoffman": "AMC Hoffman Center 22 (#337): 17 films today, 52 days, 1263 showtimes",
-        "tysons": "AMC Tysons Corner 16 (#366): 10 films today, 43 days, 1292 showtimes",
-        "georgetown": "AMC Georgetown 14 (#2654): 9 films today, 42 days, 823 showtimes"
+        "hoffman": "AMC Hoffman Center 22 (#337): 17 films today, 52 days, 1265 showtimes",
+        "tysons": "AMC Tysons Corner 16 (#366): 10 films today, 43 days, 1295 showtimes",
+        "georgetown": "AMC Georgetown 14 (#2654): 9 films today, 42 days, 825 showtimes"
       }
     },
     "miracle": {
       "ok": true,
-      "ms": 2613,
+      "ms": 4682,
       "summary": {
         "events": 7,
         "days": 4,
@@ -37,7 +37,7 @@
     },
     "suns": {
       "ok": true,
-      "ms": 5058,
+      "ms": 5070,
       "summary": {
         "events": 14,
         "filmPages": 2,
@@ -47,15 +47,15 @@
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4177,
+      "ms": 4324,
       "summary": {
-        "si-lockheed": "0 features today, 3 days with features, 5 dates listed, 7 films on the page",
+        "si-lockheed": "0 features today, 4 days with features, 6 dates listed, 7 films on the page",
         "si-airbus": "0 features today, 4 days with features, 6 dates listed, 7 films on the page"
       }
     },
     "angelika": {
       "ok": true,
-      "ms": 3304,
+      "ms": 3042,
       "summary": {
         "today": 3,
         "days": 1,
@@ -64,21 +64,19 @@
     },
     "afi": {
       "ok": true,
-      "ms": 28268,
+      "ms": 52054,
       "summary": {
         "films": 64,
         "errs": 0,
-        "today": 10,
+        "today": 6,
         "days": 58
       }
     },
     "4eye": {
-      "ok": true,
-      "ms": 3599,
-      "summary": {
-        "rows": 8,
-        "today": 2
-      }
+      "ok": false,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n",
+      "blocked": false,
+      "ms": 60078
     }
   },
   "theaters": {
@@ -110,7 +108,7 @@
       "ok": true,
       "dataDate": "2026-12-21",
       "source": "alamo",
-      "filmsToday": 6,
+      "filmsToday": 5,
       "days": 28,
       "error": null
     },
@@ -126,7 +124,7 @@
       "ok": true,
       "dataDate": "2026-12-21",
       "source": "afi",
-      "filmsToday": 10,
+      "filmsToday": 6,
       "days": 58,
       "error": null
     },
@@ -147,12 +145,12 @@
       "error": null
     },
     "4eye": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2026-12-21",
       "source": "4eye",
       "filmsToday": 2,
       "days": 5,
-      "error": null
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n"
     },
     "suns": {
       "ok": true,
@@ -167,7 +165,7 @@
       "dataDate": "2026-12-21",
       "source": "cinemaclock",
       "filmsToday": 0,
-      "days": 3,
+      "days": 4,
       "error": null
     },
     "si-airbus": {
