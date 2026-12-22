@@ -1,61 +1,61 @@
 {
-  "runAt": "2026-12-21T19:58:02.639Z",
-  "today": "2026-12-21",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/50886018775",
+  "runAt": "2026-12-22T15:22:10.338Z",
+  "today": "2026-12-22",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/51094301769",
   "afiSpecials": {
     "ok": true,
-    "dataDate": "2026-12-21",
-    "films": 64,
+    "dataDate": "2026-12-22",
+    "films": 62,
     "error": null
   },
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 97,
+      "ms": 584,
       "summary": {
-        "alamo-dc": "5 films today, 28 days",
-        "alamo-cc": "4 films today, 28 days"
+        "alamo-dc": "5 films today, 27 days",
+        "alamo-cc": "4 films today, 27 days"
       }
     },
     "amc": {
       "ok": true,
-      "ms": 23145,
+      "ms": 26193,
       "summary": {
-        "hoffman": "AMC Hoffman Center 22 (#337): 17 films today, 52 days, 1265 showtimes",
-        "tysons": "AMC Tysons Corner 16 (#366): 10 films today, 43 days, 1295 showtimes",
-        "georgetown": "AMC Georgetown 14 (#2654): 9 films today, 42 days, 825 showtimes"
+        "hoffman": "AMC Hoffman Center 22 (#337): 15 films today, 51 days, 1346 showtimes",
+        "tysons": "AMC Tysons Corner 16 (#366): 10 films today, 42 days, 1251 showtimes",
+        "georgetown": "AMC Georgetown 14 (#2654): 9 films today, 42 days, 767 showtimes"
       }
     },
     "miracle": {
       "ok": true,
-      "ms": 4682,
+      "ms": 2219,
       "summary": {
-        "events": 7,
-        "days": 4,
+        "events": 6,
+        "days": 3,
         "today": 1
       }
     },
     "suns": {
       "ok": true,
-      "ms": 5070,
+      "ms": 3824,
       "summary": {
-        "events": 14,
-        "filmPages": 2,
-        "days": 7,
-        "today": 2
+        "events": 12,
+        "filmPages": 1,
+        "days": 6,
+        "today": 1
       }
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4324,
+      "ms": 4988,
       "summary": {
-        "si-lockheed": "0 features today, 4 days with features, 6 dates listed, 7 films on the page",
-        "si-airbus": "0 features today, 4 days with features, 6 dates listed, 7 films on the page"
+        "si-lockheed": "1 features today, 4 days with features, 6 dates listed, 7 films on the page",
+        "si-airbus": "1 features today, 4 days with features, 6 dates listed, 7 films on the page"
       }
     },
     "angelika": {
       "ok": true,
-      "ms": 3042,
+      "ms": 2366,
       "summary": {
         "today": 3,
         "days": 1,
@@ -64,41 +64,43 @@
     },
     "afi": {
       "ok": true,
-      "ms": 52054,
+      "ms": 27328,
       "summary": {
-        "films": 64,
+        "films": 62,
         "errs": 0,
-        "today": 6,
+        "today": 9,
         "days": 58
       }
     },
     "4eye": {
-      "ok": false,
-      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n",
-      "blocked": false,
-      "ms": 60078
+      "ok": true,
+      "ms": 3188,
+      "summary": {
+        "rows": 6,
+        "today": 0
+      }
     }
   },
   "theaters": {
     "hoffman": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "amc",
-      "filmsToday": 17,
-      "days": 52,
+      "filmsToday": 15,
+      "days": 51,
       "error": null
     },
     "tysons": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "amc",
       "filmsToday": 10,
-      "days": 43,
+      "days": 42,
       "error": null
     },
     "georgetown": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "amc",
       "filmsToday": 9,
       "days": 42,
@@ -106,73 +108,73 @@
     },
     "alamo-dc": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "alamo",
       "filmsToday": 5,
-      "days": 28,
+      "days": 27,
       "error": null
     },
     "alamo-cc": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "alamo",
       "filmsToday": 4,
-      "days": 28,
+      "days": 27,
       "error": null
     },
     "afi": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "afi",
-      "filmsToday": 6,
+      "filmsToday": 9,
       "days": 58,
       "error": null
     },
     "miracle": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "miracle",
       "filmsToday": 1,
-      "days": 4,
+      "days": 3,
       "error": null
     },
     "angelika": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "angelika",
       "filmsToday": 3,
       "days": 1,
       "error": null
     },
     "4eye": {
-      "ok": false,
-      "dataDate": "2026-12-21",
+      "ok": true,
+      "dataDate": "2026-12-22",
       "source": "4eye",
-      "filmsToday": 2,
-      "days": 5,
-      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n"
+      "filmsToday": 0,
+      "days": 4,
+      "error": null
     },
     "suns": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "suns",
-      "filmsToday": 2,
-      "days": 7,
+      "filmsToday": 1,
+      "days": 6,
       "error": null
     },
     "si-lockheed": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "cinemaclock",
-      "filmsToday": 0,
+      "filmsToday": 1,
       "days": 4,
       "error": null
     },
     "si-airbus": {
       "ok": true,
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "source": "cinemaclock",
-      "filmsToday": 0,
+      "filmsToday": 1,
       "days": 4,
       "error": null
     }
