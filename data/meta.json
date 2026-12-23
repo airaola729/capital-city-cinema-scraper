@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-23T15:21:31.200Z",
+  "runAt": "2026-12-23T17:35:29.121Z",
   "today": "2026-12-23",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/51367403177",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/51395941823",
   "afiSpecials": {
     "ok": true,
     "dataDate": "2026-12-23",
@@ -11,15 +11,15 @@
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 199,
+      "ms": 796,
       "summary": {
-        "alamo-dc": "5 films today, 40 days",
-        "alamo-cc": "4 films today, 41 days"
+        "alamo-dc": "4 films today, 40 days",
+        "alamo-cc": "3 films today, 41 days"
       }
     },
     "amc": {
       "ok": true,
-      "ms": 30735,
+      "ms": 31652,
       "summary": {
         "hoffman": "AMC Hoffman Center 22 (#337): 18 films today, 50 days, 1852 showtimes",
         "tysons": "AMC Tysons Corner 16 (#366): 11 films today, 42 days, 1330 showtimes",
@@ -28,7 +28,7 @@
     },
     "miracle": {
       "ok": true,
-      "ms": 5390,
+      "ms": 4286,
       "summary": {
         "events": 5,
         "days": 2,
@@ -37,17 +37,17 @@
     },
     "suns": {
       "ok": true,
-      "ms": 5255,
+      "ms": 4001,
       "summary": {
         "events": 10,
-        "filmPages": 2,
-        "days": 4,
-        "today": 0
+        "filmPages": 1,
+        "days": 5,
+        "today": 1
       }
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 5500,
+      "ms": 5813,
       "summary": {
         "si-lockheed": "1 features today, 4 days with features, 6 dates listed, 7 films on the page",
         "si-airbus": "1 features today, 4 days with features, 6 dates listed, 7 films on the page"
@@ -55,26 +55,26 @@
     },
     "angelika": {
       "ok": true,
-      "ms": 3053,
+      "ms": 2347,
       "summary": {
-        "today": 3,
+        "today": 2,
         "days": 1,
         "soon": 13
       }
     },
     "afi": {
       "ok": true,
-      "ms": 27635,
+      "ms": 35076,
       "summary": {
         "films": 58,
         "errs": 0,
-        "today": 8,
+        "today": 7,
         "days": 58
       }
     },
     "4eye": {
       "ok": true,
-      "ms": 5256,
+      "ms": 3145,
       "summary": {
         "rows": 6,
         "today": 0
@@ -110,7 +110,7 @@
       "ok": true,
       "dataDate": "2026-12-23",
       "source": "alamo",
-      "filmsToday": 5,
+      "filmsToday": 4,
       "days": 40,
       "error": null
     },
@@ -118,7 +118,7 @@
       "ok": true,
       "dataDate": "2026-12-23",
       "source": "alamo",
-      "filmsToday": 4,
+      "filmsToday": 3,
       "days": 41,
       "error": null
     },
@@ -126,7 +126,7 @@
       "ok": true,
       "dataDate": "2026-12-23",
       "source": "afi",
-      "filmsToday": 8,
+      "filmsToday": 7,
       "days": 58,
       "error": null
     },
@@ -142,7 +142,7 @@
       "ok": true,
       "dataDate": "2026-12-23",
       "source": "angelika",
-      "filmsToday": 3,
+      "filmsToday": 2,
       "days": 1,
       "error": null
     },
@@ -158,8 +158,8 @@
       "ok": true,
       "dataDate": "2026-12-23",
       "source": "suns",
-      "filmsToday": 0,
-      "days": 4,
+      "filmsToday": 1,
+      "days": 5,
       "error": null
     },
     "si-lockheed": {
