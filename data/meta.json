@@ -1,34 +1,34 @@
 {
-  "runAt": "2026-12-26T15:21:51.118Z",
+  "runAt": "2026-12-26T16:40:27.705Z",
   "today": "2026-12-26",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/51967407871",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/51976775650",
   "afiSpecials": {
-    "ok": true,
+    "ok": false,
     "dataDate": "2026-12-26",
     "films": 51,
-    "error": null
+    "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://silver.afi.com/now-playing/\", waiting until \"domcontentloaded\"\n"
   },
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 317,
+      "ms": 142,
       "summary": {
-        "alamo-dc": "7 films today, 38 days",
-        "alamo-cc": "7 films today, 39 days"
+        "alamo-dc": "6 films today, 38 days",
+        "alamo-cc": "6 films today, 39 days"
       }
     },
     "amc": {
       "ok": true,
-      "ms": 24025,
+      "ms": 24067,
       "summary": {
-        "hoffman": "AMC Hoffman Center 22 (#337): 19 films today, 47 days, 1497 showtimes",
+        "hoffman": "AMC Hoffman Center 22 (#337): 19 films today, 47 days, 1496 showtimes",
         "tysons": "AMC Tysons Corner 16 (#366): 11 films today, 39 days, 1116 showtimes",
         "georgetown": "AMC Georgetown 14 (#2654): 10 films today, 44 days, 916 showtimes"
       }
     },
     "miracle": {
       "ok": true,
-      "ms": 2360,
+      "ms": 2334,
       "summary": {
         "events": 3,
         "days": 1,
@@ -37,7 +37,7 @@
     },
     "suns": {
       "ok": true,
-      "ms": 5247,
+      "ms": 5549,
       "summary": {
         "events": 8,
         "filmPages": 2,
@@ -47,7 +47,7 @@
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4329,
+      "ms": 4305,
       "summary": {
         "si-lockheed": "1 features today, 6 days with features, 7 dates listed, 8 films on the page",
         "si-airbus": "1 features today, 5 days with features, 7 dates listed, 7 films on the page"
@@ -55,7 +55,7 @@
     },
     "angelika": {
       "ok": true,
-      "ms": 3077,
+      "ms": 3190,
       "summary": {
         "today": 3,
         "days": 1,
@@ -63,18 +63,14 @@
       }
     },
     "afi": {
-      "ok": true,
-      "ms": 15833,
-      "summary": {
-        "films": 51,
-        "errs": 0,
-        "today": 4,
-        "days": 58
-      }
+      "ok": false,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://silver.afi.com/now-playing/\", waiting until \"domcontentloaded\"\n",
+      "blocked": false,
+      "ms": 60059
     },
     "4eye": {
       "ok": true,
-      "ms": 4887,
+      "ms": 6399,
       "summary": {
         "rows": 6,
         "today": 3
@@ -110,7 +106,7 @@
       "ok": true,
       "dataDate": "2026-12-26",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 38,
       "error": null
     },
@@ -118,17 +114,17 @@
       "ok": true,
       "dataDate": "2026-12-26",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 39,
       "error": null
     },
     "afi": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2026-12-26",
       "source": "afi",
       "filmsToday": 4,
       "days": 58,
-      "error": null
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://silver.afi.com/now-playing/\", waiting until \"domcontentloaded\"\n"
     },
     "miracle": {
       "ok": true,
