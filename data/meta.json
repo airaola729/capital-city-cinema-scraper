@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-27T15:24:32.480Z",
+  "runAt": "2026-12-27T17:07:15.733Z",
   "today": "2026-12-27",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/52129706629",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/52142427583",
   "afiSpecials": {
     "ok": false,
     "dataDate": "2026-12-26",
@@ -9,11 +9,72 @@
     "error": "only 0 films parsed (ids found 0, errors 0)"
   },
   "sources": {
+    "alamo": {
+      "ok": true,
+      "ms": 176,
+      "summary": {
+        "alamo-dc": "6 films today, 37 days",
+        "alamo-cc": "7 films today, 38 days"
+      }
+    },
+    "amc": {
+      "ok": true,
+      "ms": 24054,
+      "summary": {
+        "hoffman": "AMC Hoffman Center 22 (#337): 19 films today, 47 days, 1378 showtimes",
+        "tysons": "AMC Tysons Corner 16 (#366): 11 films today, 38 days, 1031 showtimes",
+        "georgetown": "AMC Georgetown 14 (#2654): 10 films today, 43 days, 848 showtimes"
+      }
+    },
+    "miracle": {
+      "ok": true,
+      "ms": 173,
+      "summary": {
+        "events": 0,
+        "days": 0,
+        "today": 0
+      }
+    },
+    "suns": {
+      "ok": true,
+      "ms": 5751,
+      "summary": {
+        "events": 5,
+        "filmPages": 2,
+        "days": 3,
+        "today": 2
+      }
+    },
+    "cinemaclock": {
+      "ok": true,
+      "ms": 4534,
+      "summary": {
+        "si-lockheed": "1 features today, 6 days with features, 7 dates listed, 8 films on the page",
+        "si-airbus": "1 features today, 5 days with features, 7 dates listed, 7 films on the page"
+      }
+    },
+    "angelika": {
+      "ok": true,
+      "ms": 3340,
+      "summary": {
+        "today": 3,
+        "days": 1,
+        "soon": 12
+      }
+    },
     "afi": {
       "ok": false,
       "error": "only 0 films parsed (ids found 0, errors 0)",
       "blocked": false,
-      "ms": 3919
+      "ms": 4076
+    },
+    "4eye": {
+      "ok": true,
+      "ms": 3299,
+      "summary": {
+        "rows": 21,
+        "today": 1
+      }
     }
   },
   "theaters": {
@@ -45,7 +106,7 @@
       "ok": true,
       "dataDate": "2026-12-27",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 37,
       "error": null
     },
@@ -95,6 +156,22 @@
       "source": "suns",
       "filmsToday": 2,
       "days": 3,
+      "error": null
+    },
+    "si-lockheed": {
+      "ok": true,
+      "dataDate": "2026-12-27",
+      "source": "cinemaclock",
+      "filmsToday": 1,
+      "days": 6,
+      "error": null
+    },
+    "si-airbus": {
+      "ok": true,
+      "dataDate": "2026-12-27",
+      "source": "cinemaclock",
+      "filmsToday": 1,
+      "days": 5,
       "error": null
     }
   }
