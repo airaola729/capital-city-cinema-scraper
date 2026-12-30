@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-30T15:23:19.572Z",
+  "runAt": "2026-12-30T18:04:10.257Z",
   "today": "2026-12-30",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/52779575783",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/52808739556",
   "afiSpecials": {
     "ok": true,
     "dataDate": "2026-12-30",
@@ -11,24 +11,24 @@
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 185,
+      "ms": 608,
       "summary": {
-        "alamo-dc": "7 films today, 35 days",
-        "alamo-cc": "7 films today, 36 days"
+        "alamo-dc": "6 films today, 35 days",
+        "alamo-cc": "6 films today, 36 days"
       }
     },
     "amc": {
       "ok": true,
-      "ms": 18382,
+      "ms": 18451,
       "summary": {
-        "hoffman": "AMC Hoffman Center 22 (#337): 19 films today, 48 days, 1105 showtimes",
-        "tysons": "AMC Tysons Corner 16 (#366): 11 films today, 39 days, 852 showtimes",
-        "georgetown": "AMC Georgetown 14 (#2654): 10 films today, 46 days, 652 showtimes"
+        "hoffman": "AMC Hoffman Center 22 (#337): 19 films today, 48 days, 1091 showtimes",
+        "tysons": "AMC Tysons Corner 16 (#366): 11 films today, 36 days, 837 showtimes",
+        "georgetown": "AMC Georgetown 14 (#2654): 10 films today, 41 days, 638 showtimes"
       }
     },
     "miracle": {
       "ok": true,
-      "ms": 4101,
+      "ms": 4924,
       "summary": {
         "events": 12,
         "days": 0,
@@ -37,7 +37,7 @@
     },
     "suns": {
       "ok": true,
-      "ms": 5138,
+      "ms": 5793,
       "summary": {
         "events": 57,
         "filmPages": 2,
@@ -47,7 +47,7 @@
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4231,
+      "ms": 4691,
       "summary": {
         "si-lockheed": "1 features today, 4 days with features, 7 dates listed, 7 films on the page",
         "si-airbus": "1 features today, 4 days with features, 7 dates listed, 7 films on the page"
@@ -55,7 +55,7 @@
     },
     "angelika": {
       "ok": true,
-      "ms": 2991,
+      "ms": 2341,
       "summary": {
         "today": 3,
         "days": 1,
@@ -64,21 +64,19 @@
     },
     "afi": {
       "ok": true,
-      "ms": 20404,
+      "ms": 23931,
       "summary": {
         "films": 51,
         "errs": 0,
-        "today": 5,
+        "today": 4,
         "days": 57
       }
     },
     "4eye": {
-      "ok": true,
-      "ms": 3291,
-      "summary": {
-        "rows": 20,
-        "today": 0
-      }
+      "ok": false,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n",
+      "blocked": false,
+      "ms": 60099
     }
   },
   "theaters": {
@@ -95,7 +93,7 @@
       "dataDate": "2026-12-30",
       "source": "amc",
       "filmsToday": 11,
-      "days": 39,
+      "days": 36,
       "error": null
     },
     "georgetown": {
@@ -103,14 +101,14 @@
       "dataDate": "2026-12-30",
       "source": "amc",
       "filmsToday": 10,
-      "days": 46,
+      "days": 41,
       "error": null
     },
     "alamo-dc": {
       "ok": true,
       "dataDate": "2026-12-30",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 35,
       "error": null
     },
@@ -118,7 +116,7 @@
       "ok": true,
       "dataDate": "2026-12-30",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 36,
       "error": null
     },
@@ -126,7 +124,7 @@
       "ok": true,
       "dataDate": "2026-12-30",
       "source": "afi",
-      "filmsToday": 5,
+      "filmsToday": 4,
       "days": 57,
       "error": null
     },
@@ -147,12 +145,12 @@
       "error": null
     },
     "4eye": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2026-12-30",
       "source": "4eye",
       "filmsToday": 0,
       "days": 16,
-      "error": null
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://4eyefilmcenter.org/now-playing/\", waiting until \"domcontentloaded\"\n"
     },
     "suns": {
       "ok": true,
