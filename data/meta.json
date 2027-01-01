@@ -1,7 +1,7 @@
 {
-  "runAt": "2027-01-01T15:21:30.845Z",
+  "runAt": "2027-01-01T18:33:12.196Z",
   "today": "2027-01-01",
-  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/53157951361",
+  "runUrl": "https://github.com/airaola729/capital-city-cinema-scraper/actions/runs/53181173485",
   "afiSpecials": {
     "ok": true,
     "dataDate": "2027-01-01",
@@ -11,24 +11,21 @@
   "sources": {
     "alamo": {
       "ok": true,
-      "ms": 559,
+      "ms": 311,
       "summary": {
         "alamo-dc": "8 films today, 34 days",
-        "alamo-cc": "7 films today, 35 days"
+        "alamo-cc": "6 films today, 35 days"
       }
     },
     "amc": {
-      "ok": true,
-      "ms": 15314,
-      "summary": {
-        "hoffman": "AMC Hoffman Center 22 (#337): 22 films today, 48 days, 862 showtimes",
-        "tysons": "AMC Tysons Corner 16 (#366): 13 films today, 34 days, 694 showtimes",
-        "georgetown": "AMC Georgetown 14 (#2654): 12 films today, 39 days, 502 showtimes"
-      }
+      "ok": false,
+      "error": "all three AMC theaters failed: {\"hoffman\":\"FAILED AMC API HTTP 404 for /v2/theatres/337/showtimes?page-size=100&page-number=9: {\\\"errors\\\":[{\\\"id\\\":\\\"0f38c660-8d40-44e8-b1f9-ccb4cd29cb7d\\\",\\\"code\\\":5301,\\\"exceptionMessage\\\":\\\"Couldn\\\\u0027t locate a Movie with an id of 76564.\\\"}]}\",\"tysons\":\"FAILED AMC API HTTP 404 for /v2/theatres/366/showtimes?page-size=100&page-number=7: {\\\"errors\\\":[{\\\"id\\\":\\\"901a1021-a896-4a02-814c-1b77e0aea606\\\",\\\"code\\\":5301,\\\"exceptionMessage\\\":\\\"Couldn\\\\u0027t locate a ",
+      "blocked": false,
+      "ms": 14269
     },
     "miracle": {
       "ok": true,
-      "ms": 5118,
+      "ms": 2404,
       "summary": {
         "events": 12,
         "days": 9,
@@ -37,7 +34,7 @@
     },
     "suns": {
       "ok": true,
-      "ms": 7277,
+      "ms": 6968,
       "summary": {
         "events": 55,
         "filmPages": 3,
@@ -47,7 +44,7 @@
     },
     "cinemaclock": {
       "ok": true,
-      "ms": 4837,
+      "ms": 4227,
       "summary": {
         "si-lockheed": "0 features today, 1 days with features, 1 dates listed, 7 films on the page",
         "si-airbus": "1 features today, 2 days with features, 2 dates listed, 5 films on the page"
@@ -55,7 +52,7 @@
     },
     "angelika": {
       "ok": true,
-      "ms": 2425,
+      "ms": 2933,
       "summary": {
         "today": 3,
         "days": 1,
@@ -64,7 +61,7 @@
     },
     "afi": {
       "ok": true,
-      "ms": 17512,
+      "ms": 18428,
       "summary": {
         "films": 51,
         "errs": 0,
@@ -74,7 +71,7 @@
     },
     "4eye": {
       "ok": true,
-      "ms": 3129,
+      "ms": 3372,
       "summary": {
         "rows": 26,
         "today": 1
@@ -83,28 +80,28 @@
   },
   "theaters": {
     "hoffman": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2027-01-01",
       "source": "amc",
       "filmsToday": 22,
       "days": 48,
-      "error": null
+      "error": "AMC API HTTP 404 for /v2/theatres/337/showtimes?page-size=100&page-number=9: {\"errors\":[{\"id\":\"0f38c660-8d40-44e8-b1f9-ccb4cd29cb7d\",\"code\":5301,\"exceptionMessage\":\"Couldn\\u0027t locate a Movie with an id of 76564.\"}]}"
     },
     "tysons": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2027-01-01",
       "source": "amc",
       "filmsToday": 13,
       "days": 34,
-      "error": null
+      "error": "AMC API HTTP 404 for /v2/theatres/366/showtimes?page-size=100&page-number=7: {\"errors\":[{\"id\":\"901a1021-a896-4a02-814c-1b77e0aea606\",\"code\":5301,\"exceptionMessage\":\"Couldn\\u0027t locate a Movie with an id of 76564.\"}]}"
     },
     "georgetown": {
-      "ok": true,
+      "ok": false,
       "dataDate": "2027-01-01",
       "source": "amc",
       "filmsToday": 12,
       "days": 39,
-      "error": null
+      "error": "AMC API HTTP 404 for /v2/theatres/2654/showtimes?page-size=100&page-number=5: {\"errors\":[{\"id\":\"efe8e027-dee0-463b-98b0-6df02af29b26\",\"code\":5301,\"exceptionMessage\":\"Couldn\\u0027t locate a Movie with an id of 76564.\"}]}"
     },
     "alamo-dc": {
       "ok": true,
@@ -118,7 +115,7 @@
       "ok": true,
       "dataDate": "2027-01-01",
       "source": "alamo",
-      "filmsToday": 7,
+      "filmsToday": 6,
       "days": 35,
       "error": null
     },
